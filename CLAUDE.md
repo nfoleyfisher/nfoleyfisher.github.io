@@ -110,7 +110,9 @@ Update this section and `README.md` as these change.
   the same form, at the top of their section. Link labels sit inside square
   brackets, as on the old site. Label a link by what it leads to ("article",
   "chapter", "FEDS WP"), never just "link". The section `id`s are the targets
-  of the jump links at the top of the page; keep them in step.
+  of the jump links at the top of the page; keep them in step. Each section
+  heading ends with a `[top]` link (`<span class="to-top">`); give any new
+  section one too.
 - **The CV and e-mail appear twice.** They are on the home page and on their
   own pages. When the CV's date label or the e-mail changes, change both.
 - **Page descriptions.** Each page's `<head>` carries the same description
