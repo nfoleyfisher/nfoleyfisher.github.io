@@ -67,7 +67,8 @@ from `old-site/`.
   bio and disclaimer are word for word from the old site, including
   "policywork" as one word.
 - **Research.** Four sections: Published Articles (9), Working papers (8),
-  Other publications (4 FEDS Notes) and Recent discussions (12). Each entry
+  Other publications (a BIS Bulletin, added December 2026, and 4 FEDS
+  Notes) and Recent discussions (12). Each entry
   keeps its links to versions, co-authors and press coverage.
 - **CV.** One link, labelled with the date of the current CV, to the PDF.
 - **Contact.** One line: `E-mail: nathan.foley-fisher [at] bis.org`.
