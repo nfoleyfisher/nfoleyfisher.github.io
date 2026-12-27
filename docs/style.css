@@ -98,7 +98,9 @@ h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 
 .abstract p { margin: 0.4rem 0 0; font-size: 0.95rem; color: #333; max-width: 60rem; }
 /* One figure per paper, shown when its abstract is open. */
 .abstract figure { margin: 0.9rem 0 0.4rem; }
-.abstract img { display: block; max-width: min(100%, 40rem); height: auto; }
+/* The figure fills the width of the abstract and scales with the screen. */
+.abstract figure { max-width: 60rem; }
+.abstract img { display: block; width: 100%; height: auto; }
 .abstract figcaption { margin-top: 0.4rem; font-size: 0.88rem; color: var(--muted); }
 
 @media (max-width: 38rem) {

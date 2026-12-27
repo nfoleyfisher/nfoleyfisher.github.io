@@ -117,7 +117,8 @@ Update this section and `README.md` as these change.
   with an `<img>` (with `width`, `height`, `loading="lazy"` and a descriptive
   `alt`) and a short `<figcaption>`, placed after the abstract's paragraph.
   Image files go in `docs/figures/`, named after the paper, at most 1300
-  pixels wide, with white margins trimmed. The user chooses which papers get a
+  pixels wide (and close to that, since the figure is shown at the full
+  width of the abstract and must stay sharp), with white margins trimmed. The user chooses which papers get a
   figure and which figure; propose candidates and wait. No figures for
   "Other publications".
 - **The CV and e-mail appear twice.** They are on the home page and on their
