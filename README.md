@@ -48,7 +48,7 @@ commits it locally, and says that it is waiting. It pushes only when told to.
   - `portrait.jpg`: the home page photo, resized from `PHOTOS/img002.jpg`.
   - `favicon.svg`, `favicon.png`: the icon shown in the browser tab (white
     "NFF" on the site's blue). Both files hold the same design.
-  - `files/`: the PDFs and data the pages link to (18 files, 13 MB).
+  - `files/`: the PDFs and data the pages link to (19 files, 14 MB).
   - `figures/`: one figure for each of six papers, shown inside the opened
     abstract on the Research page.
   - `.nojekyll`: tells GitHub Pages to serve the files as they are.
