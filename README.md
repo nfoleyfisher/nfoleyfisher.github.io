@@ -46,7 +46,7 @@ commits it locally, and says that it is waiting. It pushes only when told to.
   - `style.css`: the one stylesheet.
   - `portrait.jpg`: the home page photo, resized from `PHOTOS/img002.jpg`.
   - `favicon.svg`, `favicon.png`: the icon shown in the browser tab (white
-    "NF" on the site's blue). Both files hold the same design.
+    "NFF" on the site's blue). Both files hold the same design.
   - `files/`: the PDFs and data the pages link to (18 files, 13 MB).
   - `.nojekyll`: tells GitHub Pages to serve the files as they are.
 - `PHOTOS/`: the original portrait scans. Excluded from the repository.
