@@ -25,6 +25,14 @@ points are listed under "Open points" below.
   `C:\Users\nfole\.website-git\WEBSITE`. The `.git` entry in this folder is a
   pointer file, so Git works only from this PC.
 
+## Publishing changes
+
+Edits made in this folder are not on the live site until they are pushed to
+GitHub. A push to `main` republishes the site within a minute or two.
+
+**Nathan decides when to push.** Claude Code makes and checks a change,
+commits it locally, and says that it is waiting. It pushes only when told to.
+
 ## Folder layout
 
 - `README.md`, `CLAUDE.md`: this description and the working rules for Claude

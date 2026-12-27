@@ -51,9 +51,13 @@ Update this section and `README.md` as these change.
    `docs/`. Check `git status` before each commit for anything private. `CV/`
    holds cover letters, transcripts, certificates, teaching evaluations and
    reference names.
-4. **Never push, publish or deploy without asking.** Each push needs the
-   user's explicit approval in the current conversation. Never force push.
-   Creating the GitHub repository and turning on Pages need approval too.
+4. **The user says when to push.** Never run `git push` on your own
+   initiative. Make the change, check it, commit it locally, and report that
+   it is committed but not yet on the live site. Push only when the user
+   tells you to in the current conversation. An earlier go-ahead does not
+   cover later changes, and a request to change the website is not by itself
+   a go-ahead to push. Never force push. The same holds for anything else
+   that publishes, such as changing the repository's GitHub settings.
 5. **Do not touch the old Google Site or external profiles.** The user edits
    those. Offer the text for them to paste.
 6. **Keep the e-mail address obfuscated** on the site
