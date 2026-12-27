@@ -11,20 +11,24 @@
 
 * { box-sizing: border-box; }
 
-html { font-size: 100%; -webkit-text-size-adjust: 100%; }
+/* Text size follows the old site (14pt on a monitor), a little smaller on a
+   phone. Everything else is sized in rem, so it scales with this. */
+html { font-size: clamp(1.0625rem, 0.96rem + 0.45vw, 1.1667rem); -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
   color: var(--text);
   background: #fff;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  line-height: 1.55;
+  line-height: 1.6;
 }
 
 a { color: var(--link); }
 a:hover { color: #000; }
 
-.wrap { max-width: 50rem; margin: 0 auto; padding: 0 1.25rem; }
+/* The page fills the screen up to the old site's width (about 1200px), with
+   side margins that grow from phone to monitor. */
+.wrap { max-width: 64rem; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 3rem); }
 
 /* Header and navigation */
 .site-header { background: var(--band); border-bottom: 1px solid var(--rule); }
@@ -48,10 +52,10 @@ h2 {
 }
 
 /* Home */
-.intro { display: flex; gap: 2rem; align-items: flex-start; }
+.intro { display: flex; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: flex-start; }
 .intro-text { flex: 1 1 auto; min-width: 0; }
 .intro-text p:first-child { margin-top: 0; }
-.portrait { flex: 0 0 13.5rem; width: 13.5rem; height: auto; border-radius: 3px; }
+.portrait { flex: 0 0 clamp(11rem, 24vw, 16rem); width: clamp(11rem, 24vw, 16rem); height: auto; border-radius: 3px; }
 .profiles { overflow-wrap: anywhere; }
 .disclaimer { color: var(--muted); font-size: 0.92rem; }
 
@@ -68,7 +72,7 @@ h2 {
 .cite, .meta li { overflow-wrap: anywhere; }
 .abstract { margin: 0.35rem 0 0 1.4rem; }
 .abstract summary { color: var(--muted); font-size: 0.92rem; cursor: pointer; width: fit-content; }
-.abstract p { margin: 0.4rem 0 0; font-size: 0.95rem; color: #333; }
+.abstract p { margin: 0.4rem 0 0; font-size: 0.95rem; color: #333; max-width: 60rem; }
 
 @media (max-width: 38rem) {
   .intro { flex-direction: column-reverse; gap: 1.25rem; }

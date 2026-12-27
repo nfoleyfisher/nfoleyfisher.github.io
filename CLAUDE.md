@@ -10,11 +10,16 @@ Pages and edited here. The old Google Site will then point to the new one.
 
 As of 27 December 2026:
 
-- A local Git repository exists on branch `main` with no commits. Its remote
-  `origin` is `https://github.com/nfoleyfisher/nfoleyfisher.github.io.git`,
-  a public repository that is still empty. Nothing has been pushed and GitHub
-  Pages is not yet turned on. The site's address will be
-  <https://nfoleyfisher.github.io/>. Its metadata is outside Dropbox at `C:\Users\nfole\.website-git\WEBSITE`;
+- The Git repository is on branch `main`, tracking `origin`
+  (`https://github.com/nfoleyfisher/nfoleyfisher.github.io.git`, public). The
+  first commit was pushed on 27 December 2026. Commits use the name "Nathan
+  Foley-Fisher" and the user's GitHub noreply address, set for this
+  repository only; never commit under a real e-mail address. GitHub Pages
+  must be turned on by the user (Settings, Pages, branch `main`, folder
+  `/docs`); until then <https://nfoleyfisher.github.io/> returns 404. Pages has been on
+  since 27 December 2026 and the site is live; a push to `main` republishes
+  it within a minute or two.
+  Its metadata is outside Dropbox at `C:\Users\nfole\.website-git\WEBSITE`;
   the `.git` entry here is a pointer file, so Git works only from this PC.
 - `old-site/` holds a snapshot of the five old pages.
 - `docs/` holds the built site: four pages, `style.css`, `portrait.jpg` and
@@ -98,7 +103,10 @@ Update this section and `README.md` as these change.
 
 Plain static HTML and CSS: no build step, no framework, no site generator.
 The pages are edited by hand. The header and navigation are repeated in each
-of the four pages, so change them in all four. One shared stylesheet. Pages must read well on a phone, load quickly and be
+of the four pages, so change them in all four. One shared stylesheet. Text size and page width follow the old Google Site, at
+the user's request: about 14pt text and a page up to about 1200 pixels wide on
+a monitor, narrowing fluidly for tablets and phones. Do not make the text
+smaller or the column narrower. Pages must read well on a phone, load quickly and be
 easy to edit by hand. No analytics, cookies, trackers, web fonts or other
 third-party requests. The only script is the short one at the foot of
 `research.html` that opens or closes all abstracts.

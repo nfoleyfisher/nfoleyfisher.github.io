@@ -5,9 +5,9 @@ the Google Sites page at <https://sites.google.com/site/nfoleyfisher/home>.
 The new site is hosted from a Git repository and edited in this folder; once it
 is live, the old Google Site will carry only a pointer to it.
 
-**Status (27 December 2026):** the site is built in `docs/` and can be opened
-from disk (`docs/index.html`). Nothing is committed or pushed, so it is not
-online yet. Open points are listed under "Open points" below.
+**Status (27 December 2026):** the site is live at
+<https://nfoleyfisher.github.io/>, and the old Google Site points to it. Open
+points are listed under "Open points" below.
 
 ## Decisions
 
