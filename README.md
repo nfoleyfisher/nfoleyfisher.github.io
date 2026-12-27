@@ -124,21 +124,18 @@ files, which are not for the website; copy only the PDF that is wanted.
   version, marked "(c) 2016 Elsevier B.V. All rights reserved". The other two
   "final version" files are the authors' own manuscripts. Whether to post the
   publisher's version publicly is the user's decision.
-- **Broken outside links.** A check of all 102 outside links on 27 December
-  2026 found eight not working. The three co-author links were replaced with
-  addresses Nathan supplied. These five are still on the Research page.
+- **Dead coverage links, kept on purpose.** A check of all 102 outside links
+  on 27 December 2026 found eight not working. Four were fixed with addresses
+  Nathan supplied or confirmed (three co-author pages and the AEJ:Macro data
+  repository). Nathan chose to leave the other four as they are:
   - Coverage, "Over-the-Counter Market Liquidity and Securities Lending":
     Market Insight (MLex) and Securities Lending Times give page not found;
     Moody's Analytics redirects to the Moody's home page.
   - Coverage, "Securities Lending as Wholesale Funding": the Money and Banking
     primer gives page not found.
-  - "Data and Code Repository" for the AEJ:Macro article: the link goes to a
-    sign-in page. It is a workspace link; the public project page is probably
-    `https://www.openicpsr.org/openicpsr/project/185644`, which could not be
-    confirmed because the site blocks automated checks.
   Another 27 links could not be tested because their sites refuse automated
   visitors (SSRN, the publishers' sites, FT, NYTimes, The Economist,
-  MarketWatch, NBER, ResearchGate, LinkedIn).
+  MarketWatch, NBER, ResearchGate, LinkedIn, openICPSR).
 - **CV link on the old site.** The old site's Dropbox link to the CV now shows
   "File Deleted", most likely because the CV folder was moved. The new site
   serves `CV/Dec2026.pdf` instead, as `docs/files/Foley-Fisher_CV.pdf`.

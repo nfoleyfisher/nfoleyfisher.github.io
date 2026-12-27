@@ -85,6 +85,8 @@ Update this section and `README.md` as these change.
   word. Do not correct spelling or
   wording on your own initiative; point out anything that looks like a slip and
   let the user decide.
+- **Four dead coverage links stay.** The user decided to keep them (README,
+  "Open points"). Do not remove or flag them again.
 - **Keep every link.** Each research entry has links to co-authors' pages, to
   versions of the paper and to press coverage. Carry them all over. Some
   co-authors have no link, and one co-author is linked to different pages in
