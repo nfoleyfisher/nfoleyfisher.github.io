@@ -50,8 +50,9 @@ Four pages, carrying the material of the old site's five. All wording comes
 from `old-site/`.
 
 - **Home.** The heading "Nathan Foley-Fisher: Research webpage", the bio, the
-  row of profile links (Linked-in profile, BIS webpage, SSRN, REPEC,
-  ResearchGate, Google Scholar, Orcid), the disclaimer and the portrait. The
+  row of links (IIEA, added in December 2026 and not on the old site, then
+  Linked-in profile, BIS webpage, SSRN, REPEC, ResearchGate, Google Scholar,
+  Orcid), the disclaimer and the portrait. The
   bio and disclaimer are word for word from the old site, including
   "policywork" as one word.
 - **Research.** Four sections: Published Articles (9), Working papers (8),
