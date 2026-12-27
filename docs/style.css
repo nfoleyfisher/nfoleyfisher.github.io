@@ -52,12 +52,23 @@ h2 {
 }
 
 /* Home */
-/* Bio and portrait side by side; the text block is centred on the portrait. */
-.intro { display: flex; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
-.intro-text { flex: 1 1 auto; min-width: 0; }
+/* Heading and text on the left, portrait on the right. The top of the
+   portrait lines up with the top of the heading's letters. */
+.intro {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "title photo" "text photo";
+  column-gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+.intro h1 { grid-area: title; }
+.intro-text { grid-area: text; min-width: 0; }
 .intro-text p:first-child { margin-top: 0; }
 .intro-text p:last-child { margin-bottom: 0; }
-.portrait { flex: 0 0 clamp(11rem, 24vw, 16rem); width: clamp(11rem, 24vw, 16rem); height: auto; border-radius: 3px; }
+.portrait {
+  grid-area: photo; align-self: start; margin-top: 0.45rem;
+  width: clamp(11rem, 24vw, 16rem); height: auto; border-radius: 3px;
+}
 .profiles { overflow-wrap: anywhere; }
 .disclaimer { color: var(--muted); font-size: 0.92rem; }
 
@@ -77,8 +88,8 @@ h2 {
 .abstract p { margin: 0.4rem 0 0; font-size: 0.95rem; color: #333; max-width: 60rem; }
 
 @media (max-width: 38rem) {
-  .intro { flex-direction: column-reverse; align-items: flex-start; gap: 1.25rem; }
-  .portrait { flex-basis: auto; width: 9.5rem; }
+  .intro { grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "title" "photo" "text"; }
+  .portrait { width: 9.5rem; margin: 0 0 1.25rem; }
   h1 { font-size: 1.45rem; }
 }
 
