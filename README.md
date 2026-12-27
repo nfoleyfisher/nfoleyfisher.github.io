@@ -73,7 +73,8 @@ from `old-site/`.
 
 The wording started as an exact copy of the old site. Changes made since, at
 Nathan's request (December 2026): the IIEA link and the BIS Bulletin were
-added; "policywork" became "policy work"; the link labels "Linked-in
+added; "policywork" became "policy work"; the bio now says "Federal Reserve
+Board", mentions private credit and lists life insurance companies first; the link labels "Linked-in
 profile", "REPEC" and "Orcid" became LinkedIn, RePEc and ORCID; the "[link]"
 labels on articles became "[article]" or "[chapter]"; "Recent discussions"
 became "Discussions"; the handbook chapter gained an abstract; and the CV
