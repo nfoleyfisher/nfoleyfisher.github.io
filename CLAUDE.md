@@ -113,6 +113,13 @@ Update this section and `README.md` as these change.
   of the jump links at the top of the page; keep them in step. Each section
   heading ends with a `[top]` link (`<span class="to-top">`); give any new
   section one too.
+- **Figures.** A paper may show one figure inside its abstract: a `<figure>`
+  with an `<img>` (with `width`, `height`, `loading="lazy"` and a descriptive
+  `alt`) and a short `<figcaption>`, placed after the abstract's paragraph.
+  Image files go in `docs/figures/`, named after the paper, at most 1300
+  pixels wide, with white margins trimmed. The user chooses which papers get a
+  figure and which figure; propose candidates and wait. No figures for
+  "Other publications".
 - **The CV and e-mail appear twice.** They are on the home page and on their
   own pages. When the CV's date label or the e-mail changes, change both.
 - **Page descriptions.** Each page's `<head>` carries the same description

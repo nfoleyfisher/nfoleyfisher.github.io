@@ -49,6 +49,8 @@ commits it locally, and says that it is waiting. It pushes only when told to.
   - `favicon.svg`, `favicon.png`: the icon shown in the browser tab (white
     "NFF" on the site's blue). Both files hold the same design.
   - `files/`: the PDFs and data the pages link to (18 files, 13 MB).
+  - `figures/`: one figure for each of six papers, shown inside the opened
+    abstract on the Research page.
   - `.nojekyll`: tells GitHub Pages to serve the files as they are.
 - `PHOTOS/`: the original portrait scans. Excluded from the repository.
 - `CV/`: the LaTeX source of the CV. A separate project with its own Git
@@ -88,6 +90,17 @@ with an abstract has an "Abstract" line that opens it, and the "Show
 Abstracts" link at the top opens or closes them all. Twenty-two entries have
 abstracts: all 9 articles, all 8 working papers, the BIS Bulletin and the 4
 FEDS Notes. The discussions have none.
+
+Six papers also show one figure under the abstract text, chosen by Nathan:
+three published (Self-fulfilling Runs, US Life Insurers and Systemic Risk,
+Adverse Selection Dynamics) and three working papers (The Birth of Private
+Credit, Funds of Funds, The Informational Centrality of Banks). The "Other
+publications" get no figures. The figures were cropped from the PDFs in
+`RESEARCH/MyPapers`, except the private credit one, which is Panel A of
+`fig_21_private_credit_growth.pdf` in
+`RESEARCH/INSURANCE/History/06_paper/draft/figures/`. The Self-fulfilling Runs
+and Adverse Selection Dynamics figures were cropped from the publishers'
+typeset PDFs.
 
 Where the two old pages differed, the new page follows the old plain page:
 
