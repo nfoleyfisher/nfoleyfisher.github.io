@@ -1,0 +1,106 @@
+Nathan Foley-Fisher - Research
+Search this site
+Embedded Files
+Skip to main content
+Skip to navigation
+[Nathan Foley-Fisher](/site/nfoleyfisher/home)
+[Home](/site/nfoleyfisher/home)
+[Research](/site/nfoleyfisher/research)
+[CV](/site/nfoleyfisher/cv)
+[Contact](/site/nfoleyfisher/contact)
+[Nathan Foley-Fisher](/site/nfoleyfisher/home)
+[Home](/site/nfoleyfisher/home)
+[Research](/site/nfoleyfisher/research)
+[CV](/site/nfoleyfisher/cv)
+[Contact](/site/nfoleyfisher/contact)
+More
+[Home](/site/nfoleyfisher/home)
+[Research](/site/nfoleyfisher/research)
+[CV](/site/nfoleyfisher/cv)
+[Contact](/site/nfoleyfisher/contact)
+Research
+[[Show Abstracts](/site/nfoleyfisher/research-page-with-abstracts)]
+[
+](#h.p_ID_34)Published Articles:
+"Measuring Interest Rate Risk Management by Financial Institutions" Forthcoming at the Review of Asset Pricing Studies
+ [[September 2024](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4600139)][[Poster](https://www.dropbox.com/scl/fi/yhxzmv3wdderhpgkup4w9/B0size_NBER_Poster_Sep2024.pdf?rlkey=b91f38x02ecu670hl69uzss49&st=rt7zjy6c&dl=0)][[FEDS WP](https://www.federalreserve.gov/econres/feds/files/2023067pap.pdf)] 
+With [C. Brunetti](https://scholar.google.com/citations?user=8PTUtHsAAAAJ&hl=en) and [S. Verani](https://sites.google.com/site/veranistephane/)
+Winner of the Best Conference Paper at the 16th [International Risk Management Conference (2023)](https://www.therisksociety.com/best-paper-awards-winners-past-editions/)
+Coverage: [[FSOC Annual Report](https://home.treasury.gov/system/files/261/FSOC2022AnnualReport.pdf)]
+"US Life Insurers and Systemic Risk" In D. Aikman and P. Gai (Eds.), Research Handbook of Macroprudential Policy (2026), pp. 475–498. Edward Elgar Publishing. [[link](https://www.elgaronline.com/edcollchap/book/9781035306213/chapter20.xml)]
+With [N. Heinrich](http://nathanwheinrich.com/) and [S. Verani](https://sites.google.com/site/veranistephane/)
+Extended version working paper "Are US Life Insurers the New Shadow Banks?" [[April 2023](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3534847)]
+Coverage: [[NYTimes](https://www.nytimes.com/2023/10/04/business/private-equity-insurance.html)][[News Items](https://substack.news-items.com/p/risky-business)][[NBC](https://www.nbcnews.com/business/personal-finance/insurance-companies-take-over-pension-plans-are-your-payments-risk-n1229226)][[ThinkAdvisor](https://www.thinkadvisor.com/2020/03/03/a-new-paper-on-triangular-annuity-issuers-for-agents/)][[IAR](https://www.insuranceassetrisk.com/content/news/us-life-insurers-massive-private-debt-growth-a-concern.html)][[MarketWatch](https://www.marketwatch.com/story/fed-staffers-say-life-insurers-have-leveraged-up-and-are-vulnerable-to-risks-from-the-corporate-sector-2020-02-19)]
+"Adverse Selection Dynamics in Privately-Produced Safe Debt Markets" AEJ:Macro (2024), Vol. 16 (1): pp. 441-468 [[link](https://pubs.aeaweb.org/doi/pdfplus/10.1257/mac.20210383)][[Online Appendix](https://www.aeaweb.org/doi/10.1257/mac.20210383.appx)][[Data and Code Repository](http://www.openicpsr.org/openicpsr/workspace?goToPath=/openicpsr/185644)][[FEDS WP](https://www.federalreserve.gov/econres/feds/the-dynamics-of-adverse-selection-in-privately-produced-safe-debt-markets.htm)][[NBER WP](https://www.nber.org/papers/w28016?utm_campaign=ntwh&utm_medium=email&utm_source=ntwg20)]
+With [G. Gorton](https://scholar.google.com/citations?user=gUmhh8EAAAAJ&hl=en) and [S. Verani](https://sites.google.com/site/veranistephane/)
+Coverage: [[RIJ](https://retirementincomejournal.com/article/a-closer-look-at-clos/)]
+"Self-fulfilling Runs: Evidence from the U.S. Life Insurance Industry" The Journal of Political Economy (2020), Vol. 128, No. 9, pp. 3520-3569. [[link](https://www.journals.uchicago.edu/doi/full/10.1086/708817?mobileUi=0)][[Online Appendix](https://www.journals.uchicago.edu/doi/suppl/10.1086/708817/suppl_file/2016096Appendix.pdf)][[FEDS WP](https://www.federalreserve.gov/econresdata/feds/2015/files/2015032pap.pdf)]
+With [B. Narajabad](http://www.federalreserve.gov/econresdata/borghan-narajabad.htm) and [S. Verani](https://sites.google.com/site/veranistephane/)
+Coverage: [[Money and Banking](https://www.moneyandbanking.com/commentary/2018/10/28/taking-the-sock-out-of-fsoc)][[ThinkAdvisor](https://www.thinkadvisor.com/2019/06/20/life-insurers-can-face-dangerous-runs-fed-economists/?slreturn=20190521111144)]
+"Over-the-Counter Market Liquidity and Securities Lending" Review of Economic Dynamics (2019), Vol. 33, pp. 272-294. [[link](https://www.sciencedirect.com/science/article/pii/S1094202518303120?via%3Dihub)][[Online Appendix](https://ars.els-cdn.com/content/image/1-s2.0-S1094202518303120-mmc1.pdf)][[FEDS WP](https://www.federalreserve.gov/econres/feds/files/2019011pap.pdf)][[BIS WP](https://www.bis.org/publ/work768.htm)]
+With [S. Gissler](http://stefangissler.com/) and [S. Verani](https://sites.google.com/site/veranistephane/)
+Coverage: [[Bloomberg](https://www.bloomberg.com/opinion/articles/2019-02-22/tech-companies-want-to-be-banks)][[Brookings](https://www.brookings.edu/blog/up-front/2019/02/28/hutchins-roundup-tax-incentives-for-investment-local-energy-costs-and-more/)][[Finadium](https://finadium.com/federal-reserve-paper-shows-securities-lending-benefits-to-otc-market-liquidity/)][[Market Insight (MLex)](http://www.mlex.com/Financial/DetailView.aspx?cid=1067583&Alert=True&uid=54633)][[Securities Lending Times](http://www.securitieslendingtimes.com/securitieslendingnews/article.php?article_id=222847)][[Moody's Analytics](https://www.moodysanalytics.com/regulatory-news/feb-19-19-bis-paper-on-effect-of-securities-lending-on-otc-market-liquidity)]
+"The Impact of Unconventional Monetary Policy on Firm Financing Constraints: Evidence from the Maturity Extension Program" Journal of Financial Economics (2016), Vol. 122(2), pp. 409-429. [[link](https://ideas.repec.org/a/eee/jfinec/v122y2016i2p409-429.html)][[FEDS WP](https://www.federalreserve.gov/econresdata/feds/2016/files/2016025pap.pdf)][[Philly Fed WP](https://www.philadelphiafed.org/-/media/research-and-data/publications/working-papers/2015/wp15-30.pdf)]
+With [R. Ramcharan](https://sites.google.com/site/rodneyramcharan/) and [E. Yu](https://sites.google.com/site/edisongyu/)
+Winner of the BankScope Prize for best banking paper at the 28th Australasian Finance and Banking Conference 
+Coverage: [[Bloomberg](https://www.bloomberg.com/news/articles/2016-04-07/the-federal-reserve-twisted-the-corporate-bond-market-too)][[Brookings](https://www.brookings.edu/blog/up-front/2016/04/07/hutchins-roundup-defense-spending-unconventional-monetary-policy-and-more/)]
+"Sovereign Debt Guarantees and Default: Lessons from the UK and Ireland, 1920-1938" European Economic Review (2016), Vol. 87, pp. 272-286. [[link](https://www.sciencedirect.com/science/article/pii/S0014292116301039)][[final version](https://drive.google.com/open?id=0B2WU0YORDAV9ZHJ3UUl4NzZzYjQ)]
+With [E. McLaughlin](http://www.eoinmclaughlin.ie/)
+Coverage: [[The Economist](https://www.economist.com/blighty/2014/02/21/a-messy-divorce)][[Financial Times](https://www.ft.com/content/47c407f2-376e-11e4-971c-00144feabdc0?siteedition=uk#axzz3DCp5y7Hh)][[Finance Long Run](http://financelongrun.blogspot.com/2014/08/will-independent-scotland-default-on.html)][[Positive Check](http://positivecheck.blogspot.com/2014/08/state-dissolution-sovereign-debt-and.html)][[NEP-HIS](https://nephist.wordpress.com/2014/09/15/who-will-get-the-bill-lessons-from-econhis-on-scottish-independence-indyref/)]
+"Capitalising on the Irish Land Question: Land Reform and State Banking in Ireland: 1891-1938" Financial History Review (2016), Vol. 23(1), pp. 71-109. [[link](https://www.cambridge.org/core/journals/financial-history-review/article/capitalising-on-the-irish-land-question-land-reform-and-state-banking-in-ireland-18911938/8AF25FEEBADBB9AF7B71AA4CC7D1148F)][[final version](https://drive.google.com/open?id=0B2WU0YORDAV9WkhGanAwa0Z5RWs)]
+With [E. McLaughlin](http://www.eoinmclaughlin.ie/)
+"US Real Interest Rates and Default Risk in Emerging Economies" Journal of Money, Credit and Banking (2013), Vol. 45(5), pp. 967-975. [[link](https://onlinelibrary.wiley.com/doi/full/10.1111/jmcb.12033)][[final version](https://drive.google.com/open?id=0B2WU0YORDAV9MTEwMmY0YTUtNjI2OS00OGRmLWIzMjktY2ExYThkOGMyMDgw)][[IFDP](https://www.federalreserve.gov/pubs/ifdp/2012/1051/ifdp1051.pdf)]
+With [B. Guimaraes](http://sites.google.com/site/bernaguima/)
+  
+[
+](#h.p_ID_88)Working papers:
+"The Birth of Private Credit: Causes and Consequences" [[December 2026](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7830579)][[Data](https://www.dropbox.com/scl/fi/30vabbcpccwgfq6isrit9/cfc_private_credit_1938_1955_v1.0.zip?rlkey=q0p9lx87lwxjz4rgssctg3g1b&st=nrm94a8s&dl=0)]
+With [S. Doerr](https://sites.google.com/view/sdoerr/home) and [S. Verani](https://sites.google.com/site/veranistephane/) 
+"Life Insurer Markups: Hedging, Regulation, and Adverse Selection" R&R at the Annual Review of Financial Economics [[October 2026](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7618824)]
+With [S. Verani](https://sites.google.com/site/veranistephane/) and [P. C. Yu](https://pcyu.weebly.com/) 
+"Information Networks over the Business Cycle" [[June 2025](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5284645)]
+With [G. Gorton](https://faculty.som.yale.edu/garygorton/) and [S. Verani](https://sites.google.com/site/veranistephane/)
+"Funds of Funds' Portfolio Rebalancing and Cross-Market Transmission" R&R at the Review of Financial Studies [[April 2025](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5361296)][[FEDS WP](https://www.federalreserve.gov/econres/feds/funds-of-funds-portfolio-rebalancing-during-the-covid-19-crisis.htm)] 
+With [Jeongmin "Mina" Lee](https://sites.google.com/view/minalee/home)
+"The Informational Centrality of Banks" [[December 2023](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4681300)][[FEDS WP](https://www.federalreserve.gov/econres/feds/files/2024006pap.pdf)][[NBER WP](https://www.nber.org/papers/w32007?utm_campaign=ntwh&utm_medium=email&utm_source=ntwg20)]
+With [G. Gorton](https://faculty.som.yale.edu/garygorton/) and [S. Verani](https://sites.google.com/site/veranistephane/)
+"Who Limits Arbitrage?" [[July 2020](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3361902)]
+With [B. Narajabad](http://www.federalreserve.gov/econresdata/borghan-narajabad.htm) and [S. Verani](https://sites.google.com/site/veranistephane/)
+"Securities Lending as Wholesale Funding: Evidence from the US Life Insurance Industry" [[December 2019](https://www.dropbox.com/s/5gd40s2nvog65tx/Dec2019.pdf?dl=0)][[NBER WP](http://www.nber.org/papers/w22774.pdf)]
+With [B. Narajabad](http://www.federalreserve.gov/econresdata/borghan-narajabad.htm) and [S. Verani](https://sites.google.com/site/veranistephane/)
+Coverage: [[NBER](http://www.nber.org/DevelopmentLong-TermAssetMgmt/devlongtermassetmgmt.html)][[Money and Banking](https://www.moneyandbanking.com/commentary/2016/11/7/a-primer-on-securities-lending)]
+"The Timing of Default Over Electoral Terms" [[IFDP](http://www.federalreserve.gov/pubs/ifdp/2012/1047/default.htm)]
+[
+](#h.p_ID_110)Other publications: 
+"[Life Insurers’ Role in the Intermediation Chain of Public and Private Credit to Risky Firms](https://www.federalreserve.gov/econres/notes/feds-notes/life-insurers-role-in-the-intermediation-chain-of-public-and-private-credit-to-risky-firms-20250321.html)" FEDS Notes. Washington: Board of Governors of the Federal Reserve System, March 21, 2025. 
+With S. Carlino, [N. Heinrich](http://nathanwheinrich.com/), and [S. Verani](https://sites.google.com/site/veranistephane/)
+Coverage: [[FT](https://www.ft.com/content/98e789dc-6b43-4d43-be5c-88f2dbbed17d)][[Central Banking](https://www.centralbanking.com/central-banks/financial-stability/7972585/us-life-insurers-more-exposed-to-risky-debt-than-in-2007-study)][[Life Risk News](https://liferisk.news/life-insurer-credit-risk-again-in-the-news-but-life-settlement-market-keeps-on-keeping-on/)][[RIJ](https://retirementincomejournal.com/article/cross-fire-naic-and-feds-trade-same-day-criticism/)]
+"[How Do U.S. Life Insurers Manage Liquidity in Times of Stress](https://www.federalreserve.gov/econres/notes/feds-notes/how-do-us-life-insurers-manage-liquidity-in-times-of-stress-20220823.htm)" FEDS Notes. Washington: Board of Governors of the Federal Reserve System, August 23, 2022. 
+With [N. Heinrich](http://nathanwheinrich.com/) and [S. Verani](https://sites.google.com/site/veranistephane/)
+Coverage: [[FT](https://www.ft.com/content/1aa41d97-f8a7-46d5-be71-6ec0a0cc208f)]
+"[Assessing the Size of the Risks Posed by Life Insurers' Nontraditional Liabilities](https://doi.org/10.17016/2380-7172.2358)" FEDS Notes. Washington: Board of Governors of the Federal Reserve System, May 21, 2019. 
+With [B. Narajabad](http://www.federalreserve.gov/econresdata/borghan-narajabad.htm) and [S. Verani](https://sites.google.com/site/veranistephane/)
+Coverage: [[Think Advisor](https://www.thinkadvisor.com/2019/06/20/life-insurers-can-face-dangerous-runs-fed-economists/?slreturn=20190705235233)]
+"[Funding Agreement-Backed Securities in the Enhanced Financial Accounts](http://dx.doi.org/10.17016/2380-7172.1823)" FEDS Notes. Washington: Board of Governors of the Federal Reserve System, August 5, 2016. 
+With [R. Meisenzahl](http://www.ralfmeisenzahl.com/), [B. Narajabad](http://www.federalreserve.gov/econresdata/borghan-narajabad.htm), [M. Perozek](https://www.federalreserve.gov/econres/maria-g-perozek.htm), and [S. Verani](https://sites.google.com/site/veranistephane/)
+[
+](#h.p_rZDWUy2bHN9U)Recent discussions:
+"Bank to Non-Bank Lending and the Reallocation of Credit" by J. Li, Y. Ma, C. Mendicino, D. Supera [[STFM 2026 discussion slides](https://www.dropbox.com/scl/fi/bax875f0y62kush2bh384/STFM_discussion_slides.pdf?rlkey=ygvx7gpdsjzokocamul6uft36&st=5ef0lzkz&dl=0)]
+"Lending at a Cost: Liquidity Fragility in Bond Mutual Funds" by S. Chen, A. Tran, P. Wang [[MFA 2026 discussion slides](https://www.dropbox.com/scl/fi/giymeuelqsv1nh1jvoywh/NFF_Discussion_MFA_2026.pdf?rlkey=mynefzbdhnxqd3gfwr5i6ntup&st=lgj2ceae&dl=0)]
+"When Cash Flows Turn Negative: Liquidity-Driven Selling by Pension Funds" by A. Andonov, K. Jansen, J. Rauh [[NBER 2025 discussion slides](https://www.dropbox.com/scl/fi/djsysq8pvb51iggu0jj97/NegativeCashFlows_NFF_DiscussionNBER2025.pdf?rlkey=rhieexciclw2cm1s9f870v3hj&st=8h1o2hnn&dl=0)]
+"International Portfolio Frictions" by W. Du, A. Fontana, P. Jakubik, R. Koijen and H. Shin [[IMF AMFR 2025 discussion slides](https://www.dropbox.com/scl/fi/snna1z4cgqzyyxwsi1dlr/IMF_MF_Conf_Apr2025.pdf?rlkey=dubn5tbkfsmpdc7zgnneo0ndw&st=vi8exnoz&dl=0)]
+"LASH Risk and Interest Rates" by L. Alfaro, S. Bahaj, R. Czech, J. Hazell, and I. Neamtu [[NBER 2024 discussion slides](https://www.dropbox.com/scl/fi/mfiwqpveud8oet82l1hyy/NBER_Nov2024.pdf?rlkey=5n92izm3u2phblxs2ffcu65uv&st=x2e0dzs8&dl=0)]
+"Investing in Safety" by J. Breckenfelder, V. De Falco, and M. Hoerova [[BSE 2024 discussion slides](https://www.dropbox.com/scl/fi/ir4xscn6ubj9yxga8hqo0/NFF_Discussion_BSE_June_2024.pdf?rlkey=dgpmpvecln8wn1uhn0r97fsjg&st=ljta86yu&dl=0)]
+"Wholesale Funding Runs, Spreads, and Central Bank Interventions" by J. Magnani and Y. Wang [[YPFS 2023 discussion slides](https://www.dropbox.com/scl/fi/6sp85bcvxdet0ncovsl17/NFF_Runs_Discussion_YPFS_July_2023.pdf?rlkey=5enprqq19af6zezaal0jpuiri&dl=0)][[paper link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4268058)]
+"Dynamic Equilibrium with Costly Short-Selling and Lending Market" by A. Atmaz, S. Basak, and F. Ruan [[EFA 2021 discussion slides](https://www.dropbox.com/s/m97i1wch4wv3e66/EFA_discussion_2021.pdf?dl=0)][[paper link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3516969)]
+"Worried Depositors" by M. Chavaz and P. Slutzky [[Day Ahead Conference 2020 discussion slides](https://www.dropbox.com/s/flrfojxm8zg338g/DAC2020.pdf?dl=0)][[paper link](https://matthieuchavaz.wixsite.com/home)]
+"Insurers as Asset Managers and Systemic Risk" by A. Ellul, C. Jotikasthira, A. Kartasheva, C. Lundblad, and W. Wagner [[FIRS 2019 discussion slides](https://www.dropbox.com/s/e3yldojpauyuv6z/FIRS.pdf?dl=0)][[paper link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3096147)]
+"The Bond Pricing Implications of Rating-Based Capital Requirements" by S. Murray and S. Nikolova [[CFIC 2019 discussion slides](https://www.dropbox.com/s/tesdgtmmbi7b2vj/CFIC.pdf?dl=0)][[paper link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2993558)]
+"Price and Volume Dynamics in Bubbles" by J. Liao and C. Peng [[EWFC 2019 discussion slides](https://www.dropbox.com/s/v78hp2f7phehdvi/EWFC.pdf?dl=0)][[paper link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3188960)]
+Google Sites
+Report abuse
+Google Sites
+Report abuse
+This site uses cookies from Google to deliver its services and to analyze traffic. Information about your use of this site is shared with Google. By clicking "accept", you agree to its use of cookies. [Cookie Policy](https://www.google.com/policies/technologies/cookies/)
+Reject
+Accept

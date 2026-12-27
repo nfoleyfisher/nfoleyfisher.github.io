@@ -1,0 +1,127 @@
+# Research website
+
+Source for Nathan Foley-Fisher's research website. It replicates and replaces
+the Google Sites page at <https://sites.google.com/site/nfoleyfisher/home>.
+The new site is hosted from a Git repository and edited in this folder; once it
+is live, the old Google Site will carry only a pointer to it.
+
+**Status (27 December 2026):** the site is built in `docs/` and can be opened
+from disk (`docs/index.html`). Nothing is committed or pushed, so it is not
+online yet. Open points are listed under "Open points" below.
+
+## Decisions
+
+- **Host:** GitHub Pages, on the free `github.io` address. No custom domain.
+  The repository is `github.com/nfoleyfisher/nfoleyfisher.github.io` and the
+  site's address will be <https://nfoleyfisher.github.io/>. A free GitHub Pages site needs a public repository,
+  so everything committed here is public.
+- **Design:** plain static HTML and CSS, with no build step and no scripts
+  from third parties.
+- **Files:** every PDF and data file the site links to is copied into this
+  repository and served from it, instead of from Dropbox and Google Drive.
+- **CV:** only the single compiled PDF of the current CV goes on the site.
+  Nothing else from `CV/` is ever published.
+- **Git metadata:** kept outside Dropbox, at
+  `C:\Users\nfole\.website-git\WEBSITE`. The `.git` entry in this folder is a
+  pointer file, so Git works only from this PC.
+
+## Folder layout
+
+- `README.md`, `CLAUDE.md`: this description and the working rules for Claude
+  Code.
+- `old-site/`: a snapshot of the five old pages taken on 27 December 2026. Each
+  page is saved as the raw `.html` and as a `.txt` extract of its text and
+  links. This is the reference for wording once the old site becomes a pointer.
+  Do not edit it.
+- `docs/`: the website itself. GitHub Pages serves this folder.
+  - `index.html`, `research.html`, `cv.html`, `contact.html`: the four pages.
+  - `style.css`: the one stylesheet.
+  - `portrait.jpg`: the home page photo, resized from `PHOTOS/img002.jpg`.
+  - `files/`: the PDFs and data the pages link to (18 files, 13 MB).
+  - `.nojekyll`: tells GitHub Pages to serve the files as they are.
+- `PHOTOS/`: the original portrait scans. Excluded from the repository.
+- `CV/`: the LaTeX source of the CV. A separate project with its own Git
+  history, linked to Overleaf, and its own `README.md` and `CLAUDE.md`. It is
+  excluded from this repository by `.gitignore`.
+
+## What the site contains
+
+Four pages, carrying the material of the old site's five. All wording comes
+from `old-site/`.
+
+- **Home.** The heading "Nathan Foley-Fisher: Research webpage", the bio, the
+  row of profile links (Linked-in profile, BIS webpage, SSRN, REPEC,
+  ResearchGate, Google Scholar, Orcid), the disclaimer and the portrait. The
+  bio and disclaimer are word for word from the old site, including
+  "policywork" as one word.
+- **Research.** Four sections: Published Articles (9), Working papers (8),
+  Other publications (4 FEDS Notes) and Recent discussions (12). Each entry
+  keeps its links to versions, co-authors and press coverage.
+- **CV.** One link, labelled with the date of the current CV, to the PDF.
+- **Contact.** One line: `E-mail: nathan.foley-fisher [at] bis.org`.
+
+### Abstracts
+
+The old site had a second copy of the Research page with abstracts, and the
+two copies had drifted apart. The new site has one Research page. Each entry
+with an abstract has an "Abstract" line that opens it, and the "Show
+Abstracts" link at the top opens or closes them all. Twenty entries have
+abstracts: 8 of the 9 articles, all 8 working papers and the 4 FEDS Notes.
+
+Where the two old pages differed, the new page follows the old plain page:
+
+- "Are US Life Insurers the New Shadow Banks?" appears as a line under the
+  handbook chapter "US Life Insurers and Systemic Risk", not as its own
+  working paper. Its abstract, and two links that only the old with-abstracts
+  page had (the handbook conference page and a September 2024 PDF of the
+  chapter), are therefore not on the new site.
+- The first section is headed "Published Articles:".
+- The discussion slides are labelled with their year ("FIRS 2019 discussion
+  slides").
+
+## Files
+
+The old site served 19 files from Dropbox and Google Drive. All are now in
+`docs/files/` under plain names: the CV, the conference poster, the private
+credit data archive, the December 2019 securities lending working paper, 12
+sets of discussion slides, and the final versions of the European Economic
+Review (2016), Financial History Review (2016) and Journal of Money, Credit
+and Banking (2013) articles. Links to journals, SSRN, working paper series,
+co-authors' pages and press coverage remain external.
+
+All the papers should also be available in `RESEARCH/MyPapers`
+(`C:\Users\nfole\Dropbox\RESEARCH\MyPapers`), one PDF per paper under a short
+name (`EER.pdf`, `JPE.pdf`, `AEJM.pdf`, ...). Look there first if a paper is
+needed for the site. That folder also holds writing notes and other working
+files, which are not for the website; copy only the PDF that is wanted.
+
+## Open points
+
+- **European Economic Review (2016) final version.** The old Google Drive
+  link asks visitors to sign in, so the file was taken from
+  `RESEARCH/MyPapers/EER.pdf` instead. That PDF is the publisher's typeset
+  version, marked "(c) 2016 Elsevier B.V. All rights reserved". The other two
+  "final version" files are the authors' own manuscripts. Whether to post the
+  publisher's version publicly is the user's decision.
+- **CV link on the old site.** The old site's Dropbox link to the CV now shows
+  "File Deleted", most likely because the CV folder was moved. The new site
+  serves `CV/Dec2026.pdf` instead, as `docs/files/Foley-Fisher_CV.pdf`.
+
+## How the CV reaches the site
+
+The CV is compiled in `CV/` (see `CV/README.md`). To publish a new version,
+copy the compiled PDF over `docs/files/Foley-Fisher_CV.pdf`, keeping that
+name so links to it from elsewhere keep working, and update the date shown on
+the CV page (`docs/cv.html`).
+
+## Moving over from the old site
+
+1. Build the pages in `docs/` and check them against `old-site/` entry by
+   entry. Done.
+2. Commit, push to GitHub, and turn on GitHub Pages (repository Settings,
+   Pages, "Deploy from a branch", branch `main`, folder `/docs`). Confirm
+   <https://nfoleyfisher.github.io/> works.
+3. Replace the content of the old Google Site with a short note and a link to
+   the new address.
+4. Update the address on the profiles that list it (BIS, SSRN, RePEc, Google
+   Scholar, ORCID, LinkedIn, ResearchGate) and in the CV.

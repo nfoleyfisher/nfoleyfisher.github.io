@@ -1,0 +1,120 @@
+# Research website project
+
+This folder holds the source of the user's personal research website: a small
+static site that replicates and replaces
+<https://sites.google.com/site/nfoleyfisher/home>. It will be hosted on GitHub
+Pages and edited here. The old Google Site will then point to the new one.
+`README.md` has the decisions, the content inventory and the migration steps.
+
+## Current state
+
+As of 27 December 2026:
+
+- A local Git repository exists on branch `main` with no commits. Its remote
+  `origin` is `https://github.com/nfoleyfisher/nfoleyfisher.github.io.git`,
+  a public repository that is still empty. Nothing has been pushed and GitHub
+  Pages is not yet turned on. The site's address will be
+  <https://nfoleyfisher.github.io/>. Its metadata is outside Dropbox at `C:\Users\nfole\.website-git\WEBSITE`;
+  the `.git` entry here is a pointer file, so Git works only from this PC.
+- `old-site/` holds a snapshot of the five old pages.
+- `docs/` holds the built site: four pages, `style.css`, `portrait.jpg` and
+  `files/`. It has been checked against `old-site/` and viewed at desktop and
+  500-pixel widths; it has not been viewed on a real phone.
+- Open point (README, "Open points"): the European Economic Review file in
+  `docs/files/` is the publisher's typeset PDF; the user has not yet said
+  whether to post it or swap it for an author's version.
+- `PHOTOS/` holds the user's portrait scans in several sizes and formats
+  (about 55 MB). It is excluded by `.gitignore`. Only the one image chosen for
+  the home page is copied into `docs/`: `portrait.jpg`, made from
+  `img002.jpg` at 540 by 868 pixels. The user left the choice of image to
+  Claude.
+
+Update this section and `README.md` as these change.
+
+## Hard rules
+
+1. **Only the single compiled CV PDF goes on the website.** From `CV/`, the one
+   file that may ever be copied into this repository is the compiled PDF of
+   the current CV. No LaTeX source, no earlier versions, no publications list,
+   no cover letters, and nothing else from that folder.
+2. **`CV/` is a separate project.** It has its own Git history (linked to
+   Overleaf) and its own `CLAUDE.md`, whose rules apply to any work inside it.
+   It is excluded here by `.gitignore`; never remove that line, never add
+   `CV/` with `git add -f`, and never restructure it for the website's sake.
+3. **The repository is public.** Free GitHub Pages needs a public repository,
+   so every committed file is on the open web, including files outside
+   `docs/`. Check `git status` before each commit for anything private. `CV/`
+   holds cover letters, transcripts, certificates, teaching evaluations and
+   reference names.
+4. **Never push, publish or deploy without asking.** Each push needs the
+   user's explicit approval in the current conversation. Never force push.
+   Creating the GitHub repository and turning on Pages need approval too.
+5. **Do not touch the old Google Site or external profiles.** The user edits
+   those. Offer the text for them to paste.
+6. **Keep the e-mail address obfuscated** on the site
+   (`nathan.foley-fisher [at] bis.org`), as on the old one. No `mailto:` link
+   and no plain address in the page source.
+7. **Do not edit `old-site/`.** It is the record of the old site as it stood.
+
+## Content rules
+
+- **Same material as the old site.** Home, Research, CV and Contact. Do not
+  add, drop, reorder or reword entries unless asked.
+- **Copy text exactly.** Take the bio, the disclaimer, titles, co-author names,
+  dates, status notes and abstracts word for word from `old-site/*.txt`. The
+  bio and disclaimer are also quoted in `README.md`. Do not correct spelling or
+  wording on your own initiative; point out anything that looks like a slip and
+  let the user decide.
+- **Keep every link.** Each research entry has links to co-authors' pages, to
+  versions of the paper and to press coverage. Carry them all over. Some
+  co-authors have no link, and one co-author is linked to different pages in
+  different entries; keep both as they are.
+- **Host the files here.** Every PDF or data file that the old site serves
+  from Dropbox or Google Drive is copied into `docs/files/` and linked from
+  there. Links to journals, SSRN, working paper series, co-authors' pages and
+  press coverage stay external. Give the copied files plain descriptive names.
+- **Where to find papers.** PDFs of the user's papers are in
+  `C:\Users\nfole\Dropbox\RESEARCH\MyPapers`, under short names (`EER.pdf`,
+  `JPE.pdf`, ...). Look there before asking for a file. Copy only the PDF
+  needed; the writing notes and other working files there are private. Read
+  the first page of any PDF before adding it to the site.
+- **One source for the research entries.** `docs/research.html` holds each
+  entry once, with its abstract in a `<details>` element; do not create a
+  second copy of the page. Where the two old pages differed, the user chose
+  the old plain page's version (README, "Abstracts").
+- **Research entry markup.** Each entry is an `<article class="entry">` with a
+  `<p class="cite">` line, an optional `<ul class="meta">` (co-authors, awards,
+  coverage) and an optional `<details class="abstract">`. Add new entries in
+  the same form, at the top of their section. Link labels sit inside square
+  brackets, as on the old site.
+- **Stay in step with the CV.** The publication lists also appear in
+  `CV/2026_12.tex` and `CV/PublicationsList.tex`. When an entry changes on the
+  site, tell the user if the CV now disagrees. Do not edit the CV to match
+  without being asked.
+- **Write names with their accents** (Stéphane) in UTF-8 on the site. The CV
+  sources use LaTeX escapes instead; that difference is deliberate.
+
+## Design
+
+Plain static HTML and CSS: no build step, no framework, no site generator.
+The pages are edited by hand. The header and navigation are repeated in each
+of the four pages, so change them in all four. One shared stylesheet. Pages must read well on a phone, load quickly and be
+easy to edit by hand. No analytics, cookies, trackers, web fonts or other
+third-party requests. The only script is the short one at the foot of
+`research.html` that opens or closes all abstracts.
+
+GitHub Pages will serve the `docs/` folder of `main`. Use relative links
+between pages and to files, so the site works both when opened from disk and
+at whatever address it is given.
+
+## Checking work
+
+Headless Edge takes screenshots for checking layout
+(`msedge.exe --headless=new --screenshot=<png> --window-size=W,H <file URL>`);
+it cannot go narrower than 500 pixels.
+
+After changing a page, open it locally and compare it with `old-site/`: every
+section present, entries in the same order, text identical, links resolving,
+the layout intact at phone width. Confirm that each file in `docs/files/` opens
+and is the file the old site linked to. Report what was checked and what was
+not.
