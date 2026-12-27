@@ -60,34 +60,42 @@ commits it locally, and says that it is waiting. It pushes only when told to.
 Four pages, carrying the material of the old site's five. All wording comes
 from `old-site/`.
 
-- **Home.** The heading "Nathan Foley-Fisher: Research webpage", the bio, the
-  row of links (IIEA, added in December 2026 and not on the old site, then
-  Linked-in profile, BIS webpage, SSRN, REPEC, ResearchGate, Google Scholar,
-  Orcid), the disclaimer and the portrait. The
-  bio and disclaimer are word for word from the old site, including
-  "policywork" as one word.
-- **Research.** Four sections: Published Articles (9), Working papers (8),
-  Other publications (a BIS Bulletin, added December 2026, and 4 FEDS
-  Notes) and Recent discussions (12). Each entry
-  keeps its links to versions, co-authors and press coverage.
+- **Home.** The heading "Nathan Foley-Fisher: Research webpage", the bio, a
+  row of links (IIEA, LinkedIn, BIS webpage, SSRN, RePEc, ResearchGate, Google
+  Scholar, ORCID), a line with the CV link and e-mail address, the disclaimer
+  and the portrait.
+- **Research.** Jump links to the four sections, then Published Articles (9),
+  Working papers (8), Other publications (a BIS Bulletin and 4 FEDS Notes) and
+  Discussions (12). Each entry keeps its links to versions, co-authors and
+  press coverage.
 - **CV.** One link, labelled with the date of the current CV, to the PDF.
 - **Contact.** One line: `E-mail: nathan.foley-fisher [at] bis.org`.
+
+The wording started as an exact copy of the old site. Changes made since, at
+Nathan's request (December 2026): the IIEA link and the BIS Bulletin were
+added; "policywork" became "policy work"; the link labels "Linked-in
+profile", "REPEC" and "Orcid" became LinkedIn, RePEc and ORCID; the "[link]"
+labels on articles became "[article]" or "[chapter]"; "Recent discussions"
+became "Discussions"; the handbook chapter gained an abstract; and the CV
+link and e-mail address were repeated on the home page.
 
 ### Abstracts
 
 The old site had a second copy of the Research page with abstracts, and the
 two copies had drifted apart. The new site has one Research page. Each entry
 with an abstract has an "Abstract" line that opens it, and the "Show
-Abstracts" link at the top opens or closes them all. Twenty entries have
-abstracts: 8 of the 9 articles, all 8 working papers and the 4 FEDS Notes.
+Abstracts" link at the top opens or closes them all. Twenty-two entries have
+abstracts: all 9 articles, all 8 working papers, the BIS Bulletin and the 4
+FEDS Notes. The discussions have none.
 
 Where the two old pages differed, the new page follows the old plain page:
 
 - "Are US Life Insurers the New Shadow Banks?" appears as a line under the
   handbook chapter "US Life Insurers and Systemic Risk", not as its own
-  working paper. Its abstract, and two links that only the old with-abstracts
-  page had (the handbook conference page and a September 2024 PDF of the
-  chapter), are therefore not on the new site.
+  working paper. Its old abstract, and two links that only the old
+  with-abstracts page had (the handbook conference page and a September 2024
+  PDF of the chapter), are therefore not on the new site. The chapter's own
+  abstract was supplied by Nathan later.
 - The first section is headed "Published Articles:".
 - The discussion slides are labelled with their year ("FIRS 2019 discussion
   slides").
@@ -116,6 +124,23 @@ files, which are not for the website; copy only the PDF that is wanted.
   version, marked "(c) 2016 Elsevier B.V. All rights reserved". The other two
   "final version" files are the authors' own manuscripts. Whether to post the
   publisher's version publicly is the user's decision.
+- **Broken outside links.** A check of all 102 outside links on 27 December
+  2026 found these not working. They are still on the Research page.
+  - B. Narajabad's Federal Reserve page (linked in 5 entries): page not found.
+  - S. Gissler's site, `stefangissler.com`: no response.
+  - E. Yu's Google Site: asks visitors to sign in.
+  - Coverage, "Over-the-Counter Market Liquidity and Securities Lending":
+    Market Insight (MLex) and Securities Lending Times give page not found;
+    Moody's Analytics redirects to the Moody's home page.
+  - Coverage, "Securities Lending as Wholesale Funding": the Money and Banking
+    primer gives page not found.
+  - "Data and Code Repository" for the AEJ:Macro article: the link goes to a
+    sign-in page. It is a workspace link; the public project page is probably
+    `https://www.openicpsr.org/openicpsr/project/185644`, which could not be
+    confirmed because the site blocks automated checks.
+  Another 27 links could not be tested because their sites refuse automated
+  visitors (SSRN, the publishers' sites, FT, NYTimes, The Economist,
+  MarketWatch, NBER, ResearchGate, LinkedIn).
 - **CV link on the old site.** The old site's Dropbox link to the CV now shows
   "File Deleted", most likely because the CV folder was moved. The new site
   serves `CV/Dec2026.pdf` instead, as `docs/files/Foley-Fisher_CV.pdf`.

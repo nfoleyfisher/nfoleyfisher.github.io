@@ -75,7 +75,7 @@ h2 {
   grid-area: photo; align-self: start; margin-top: 0.45rem;
   width: clamp(11rem, 24vw, 16rem); height: auto; border-radius: 3px;
 }
-.profiles { overflow-wrap: anywhere; }
+.profiles, .jump { overflow-wrap: anywhere; }
 .disclaimer { color: var(--muted); font-size: 0.92rem; }
 
 /* Research */

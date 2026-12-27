@@ -72,11 +72,17 @@ Update this section and `README.md` as these change.
 
 ## Content rules
 
-- **Same material as the old site.** Home, Research, CV and Contact. Do not
-  add, drop, reorder or reword entries unless asked.
-- **Copy text exactly.** Take the bio, the disclaimer, titles, co-author names,
-  dates, status notes and abstracts word for word from `old-site/*.txt`. The
-  bio and disclaimer are also quoted in `README.md`. Do not correct spelling or
+- **Same material as the old site, plus what the user has changed.** Home,
+  Research, CV and Contact. The site began as an exact copy; the user has
+  since asked for specific changes of wording and content, listed in README
+  ("What the site contains"). Those changes stand: do not revert them to the
+  old site's wording. Beyond them, do not add, drop, reorder or reword
+  entries unless asked.
+- **Copy text exactly.** `old-site/*.txt` is the source for anything restored
+  or re-checked: bio, disclaimer, titles, co-author names, dates, status
+  notes and abstracts, word for word, except where README records a change
+  the user asked for. New material the user supplies is also used word for
+  word. Do not correct spelling or
   wording on your own initiative; point out anything that looks like a slip and
   let the user decide.
 - **Keep every link.** Each research entry has links to co-authors' pages, to
@@ -100,7 +106,14 @@ Update this section and `README.md` as these change.
   `<p class="cite">` line, an optional `<ul class="meta">` (co-authors, awards,
   coverage) and an optional `<details class="abstract">`. Add new entries in
   the same form, at the top of their section. Link labels sit inside square
-  brackets, as on the old site.
+  brackets, as on the old site. Label a link by what it leads to ("article",
+  "chapter", "FEDS WP"), never just "link". The section `id`s are the targets
+  of the jump links at the top of the page; keep them in step.
+- **The CV and e-mail appear twice.** They are on the home page and on their
+  own pages. When the CV's date label or the e-mail changes, change both.
+- **Page descriptions.** Each page's `<head>` carries the same description
+  and link-preview tags. If the bio changes materially, update them in all
+  four pages.
 - **Stay in step with the CV.** The publication lists also appear in
   `CV/2026_12.tex` and `CV/PublicationsList.tex`. When an entry changes on the
   site, tell the user if the CV now disagrees. Do not edit the CV to match
