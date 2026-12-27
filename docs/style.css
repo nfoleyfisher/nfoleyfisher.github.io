@@ -96,6 +96,10 @@ h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 
 .abstract { margin: 0.35rem 0 0 1.4rem; }
 .abstract summary { color: var(--muted); font-size: 0.92rem; cursor: pointer; width: fit-content; }
 .abstract p { margin: 0.4rem 0 0; font-size: 0.95rem; color: #333; max-width: 60rem; }
+/* One figure per paper, shown when its abstract is open. */
+.abstract figure { margin: 0.9rem 0 0.4rem; }
+.abstract img { display: block; max-width: min(100%, 40rem); height: auto; }
+.abstract figcaption { margin-top: 0.4rem; font-size: 0.88rem; color: var(--muted); }
 
 @media (max-width: 38rem) {
   .intro { grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "title" "photo" "text"; }
