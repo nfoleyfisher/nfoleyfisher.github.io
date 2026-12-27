@@ -128,7 +128,9 @@ at whatever address it is given.
 
 Headless Edge takes screenshots for checking layout
 (`msedge.exe --headless=new --screenshot=<png> --window-size=W,H <file URL>`);
-it cannot go narrower than 500 pixels.
+it cannot go narrower than 500 pixels, and screenshots of a page scrolled
+away from the top come out blank, so scrolling behaviour (the header that
+stays in place) has to be checked by the user in a browser.
 
 After changing a page, open it locally and compare it with `old-site/`: every
 section present, entries in the same order, text identical, links resolving,

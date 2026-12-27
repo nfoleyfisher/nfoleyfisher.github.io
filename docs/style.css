@@ -31,7 +31,13 @@ a:hover { color: #000; }
 .wrap { max-width: 64rem; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 3rem); }
 
 /* Header and navigation */
-.site-header { background: var(--band); border-bottom: 1px solid var(--rule); }
+/* The header stays at the top of the window while the page scrolls. */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--band); border-bottom: 1px solid var(--rule);
+}
+/* Keep a section's heading clear of the fixed header when a link jumps to it. */
+section[id] { scroll-margin-top: 6.5rem; }
 .site-header .wrap {
   display: flex; flex-wrap: wrap; align-items: baseline;
   justify-content: space-between; gap: 0.25rem 1.5rem;
@@ -94,6 +100,7 @@ h2 {
 }
 
 @media print {
+  .site-header { position: static; }
   .site-nav, .toggle { display: none; }
   .abstract summary { display: none; }
 }
