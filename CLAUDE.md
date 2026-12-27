@@ -64,6 +64,11 @@ Update this section and `README.md` as these change.
    (`nathan.foley-fisher [at] bis.org`), as on the old one. No `mailto:` link
    and no plain address in the page source.
 7. **Do not edit `old-site/`.** It is the record of the old site as it stood.
+   Its raw `.html` files are excluded by `.gitignore` and must stay out of
+   the repository: Google Sites pages embed a Google API key, which GitHub's
+   secret scanning flagged on 27 December 2026. The key is Google's, not the
+   user's. Before committing any page saved from another website, search it
+   for keys and tokens.
 
 ## Content rules
 

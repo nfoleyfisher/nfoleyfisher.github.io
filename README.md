@@ -39,7 +39,8 @@ commits it locally, and says that it is waiting. It pushes only when told to.
   Code.
 - `old-site/`: a snapshot of the five old pages taken on 27 December 2026. Each
   page is saved as the raw `.html` and as a `.txt` extract of its text and
-  links. This is the reference for wording once the old site becomes a pointer.
+  links. Only the `.txt` extracts are in the repository; the raw `.html`
+  files stay on this PC, because they embed Google's own scripts and keys. This is the reference for wording once the old site becomes a pointer.
   Do not edit it.
 - `docs/`: the website itself. GitHub Pages serves this folder.
   - `index.html`, `research.html`, `cv.html`, `contact.html`: the four pages.

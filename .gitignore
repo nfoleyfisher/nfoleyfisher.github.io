@@ -4,3 +4,7 @@ PHOTOS/
 Thumbs.db
 desktop.ini
 .dropbox*
+
+# Raw copies of the old Google Sites pages: kept on disk, not published.
+# They embed Google's own scripts and keys. The .txt extracts are tracked.
+old-site/*.html
