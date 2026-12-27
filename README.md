@@ -125,10 +125,8 @@ files, which are not for the website; copy only the PDF that is wanted.
   "final version" files are the authors' own manuscripts. Whether to post the
   publisher's version publicly is the user's decision.
 - **Broken outside links.** A check of all 102 outside links on 27 December
-  2026 found these not working. They are still on the Research page.
-  - B. Narajabad's Federal Reserve page (linked in 5 entries): page not found.
-  - S. Gissler's site, `stefangissler.com`: no response.
-  - E. Yu's Google Site: asks visitors to sign in.
+  2026 found eight not working. The three co-author links were replaced with
+  addresses Nathan supplied. These five are still on the Research page.
   - Coverage, "Over-the-Counter Market Liquidity and Securities Lending":
     Market Insight (MLex) and Securities Lending Times give page not found;
     Moody's Analytics redirects to the Moody's home page.
